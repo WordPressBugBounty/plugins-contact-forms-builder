@@ -3,7 +3,7 @@
  * Plugin Name:       Contact Form WpDevArt
  * Plugin URI:        https://wpdevart.com/wordpress-contact-form-plugin
  * Description:       Contact Form plugin is an handy and functional tool for creating and editing different types of contact forms for your WordPress website contact page. Contact Form builder plugin is the most important part of any WordPress website.
- * Version:           2.2.0
+ * Version:           2.2.1
  * Requires at least: 5.0
  * Requires PHP:      7.0
  * Author:            wpdevart

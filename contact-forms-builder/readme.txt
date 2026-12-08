@@ -5,7 +5,7 @@ Tags:  contact form, wordpress contact form, responsive contact form, form build
 Requires at least: 5.0
 Tested up to: 7.1
 Requires PHP: 7.0
-Stable tag: 2.2.0
+Stable tag: 2.2.1
 License: GPLv3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -155,6 +155,19 @@ This plugin can load fonts from Google Fonts. This only happens when a font from
 
 The admin pages link to wpdevart.com (plugin pages, support and the pro version). No data is sent to wpdevart.com.
 
+== Our Plugins ==
+
+[WooCommerce Request a Quote Plugin](https://wordpress.org/plugins/wpdevart-request-a-quote-quote-to-order-for-woocommerce/)
+[WooCommerce Estimated Delivery Date Plugin](https://wordpress.org/plugins/wpdevart-estimated-delivery-date-for-woocommerce/)
+[WooCommerce Pre-Orders Plugin](https://wordpress.org/plugins/wpdevart-pre-orders-for-woocommerce/)
+[WooCommerce Wishlist Plugin](https://wordpress.org/plugins/wda-wishlist-and-quick-view-for-woocommerce/)
+[Duplicate & Repeat Orders for WooCommerce](https://wordpress.org/plugins/wpdevart-duplicate-repeat-orders-for-woocommerce/)
+[AI Schema & GEO for WooCommerce](https://wordpress.org/plugins/wda-ai-schema-geo-for-woocommerce/)
+[WordPress Booking Calendar Plugin](https://wordpress.org/plugins/booking-calendar/)
+[WordPress Countdown Plugin](https://wordpress.org/plugins/widget-countdown/)
+[WordPress Coming Soon Plugin](https://wordpress.org/plugins/coming-soon-page/)
+[WordPress Organization Chart Plugin](https://wordpress.org/plugins/organization-chart/)
+
 == Screenshots ==
 
 1.  Front-end    
@@ -286,6 +299,10 @@ Configure design settings and then save it.
 
 == Changelog ==
 
+= 2.2.1 =
+
+* Some minor changes have been made.
+
 = 2.2.0 =
 
 * Security: the math captcha is now checked on the server. The answer is no longer sent to the browser, and each challenge can be used only once.
@@ -305,6 +322,7 @@ Configure design settings and then save it.
 * Changed: the free version stops running when the pro version is active.
 * Changed: updated the admin Bootstrap script to 3.4.1 and use the jQuery Form library included in WordPress.
 * Tested with WordPress 7.1.
+
 = 2.1.7 =
 
 * Fixed a bug.

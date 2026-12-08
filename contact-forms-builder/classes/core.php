@@ -408,6 +408,24 @@ class wpdevartForms {
 
 	public function featured_plugins() {
 		$plugins_array = array(
+			'deposits-payment-plans'      => array(
+				'image_url'   => wpda_form_PLUGIN_URI . 'images/featured_plugins/deposits-payment-plans.png',
+				'site_url'    => 'https://wpdevart.com/woocommerce-deposits-payment-plans-plugin/',
+				'title'       => 'WooCommerce Deposits & Payment Plans',
+				'description' => 'Offer deposits, installments, and flexible partial payments. It also takes care of schedules, payment links, and more.',
+			),
+			'estimated-delivery-date'        => array(
+				'image_url'   => wpda_form_PLUGIN_URI . 'images/featured_plugins/estimated-delivery-date.png',
+				'site_url'    => 'https://wpdevart.com/woocommerce-estimated-delivery-date-plugin/',
+				'title'       => 'WooCommerce Estimated Delivery Date',
+				'description' => 'This is a powerful tool for adding and managing estimated delivery dates for your products.',
+			),
+			'pre-order' => array(
+				'image_url'   => wpda_form_PLUGIN_URI . 'images/featured_plugins/pre-order.png',
+				'site_url'    => 'https://wpdevart.com/woocommerce-pre-order-plugin-with-deposits/',
+				'title'       => 'WooCommerce Pre-order',
+				'description' => 'This plugin allows you to turn any product into a pre-order item with a release date and countdown.',
+			),
 			'gallery_album'      => array(
 				'image_url'   => wpda_form_PLUGIN_URI . 'images/featured_plugins/gallery-album-icon.png',
 				'site_url'    => 'https://wpdevart.com/wordpress-gallery-plugin/',
@@ -420,11 +438,11 @@ class wpdevartForms {
 				'title'       => 'Coming soon and Maintenance mode',
 				'description' => 'Coming soon and Maintenance mode plugin is an awesome tool to show your visitors that you are working on your website to make it better.',
 			),
-			'countdown-extended' => array(
-				'image_url'   => wpda_form_PLUGIN_URI . 'images/featured_plugins/icon-128x128.png',
-				'site_url'    => 'https://wpdevart.com/wordpress-countdown-extended-version/',
-				'title'       => 'WordPress Countdown Extended',
-				'description' => 'Countdown extended is a fresh and extended version of the countdown timer. You can easily create and add countdown timers to your website.',
+			'request-quote' => array(
+				'image_url'   => wpda_form_PLUGIN_URI . 'images/featured_plugins/request-quote.png',
+				'site_url'    => 'https://wpdevart.com/woocommerce-request-a-quote-plugin',
+				'title'       => 'WooCommerce Request a Quote',
+				'description' => 'This plugin is very useful if you need to collect quote requests, offer custom deals, and much more.',
 			),
 			'Booking Calendar'   => array(
 				'image_url'   => wpda_form_PLUGIN_URI . 'images/featured_plugins/Booking_calendar_featured.png',
@@ -432,11 +450,11 @@ class wpdevartForms {
 				'title'       => 'WordPress Booking Calendar',
 				'description' => 'WordPress Booking Calendar plugin is an awesome tool to create a booking system for your website. Create booking calendars in a few minutes.',
 			),
-			'Pricing Table'      => array(
-				'image_url'   => wpda_form_PLUGIN_URI . 'images/featured_plugins/Pricing-table.png',
-				'site_url'    => 'https://wpdevart.com/wordpress-pricing-table-plugin/',
-				'title'       => 'WordPress Pricing Table',
-				'description' => 'WordPress Pricing Table plugin is a nice tool for creating beautiful pricing tables. Use WpDevArt pricing table themes and create tables just in a few minutes.',
+			'wishlist_quick_view'      => array(
+				'image_url'   => wpda_form_PLUGIN_URI . 'images/featured_plugins/wishlist-quick-view.png',
+				'site_url'    => 'https://wpdevart.com/woocommerce-wishlist-quick-view-plugin/',
+				'title'       => 'WooCommerce Wishlist & Quick View',
+				'description' => 'WooCommerce Wishlist and Quick View plugin is a must-have tool for any online store.',
 			),
 			'chart'              => array(
 				'image_url'   => wpda_form_PLUGIN_URI . 'images/featured_plugins/chart-featured.png',
@@ -479,12 +497,6 @@ class wpdevartForms {
 				'site_url'    => 'https://wpdevart.com/wordpress-facebook-comments-plugin',
 				'title'       => 'WpDevArt Social comments',
 				'description' => 'WordPress Facebook comments plugin will help you to display Facebook Comments on your website. You can use Facebook Comments on your pages/posts.',
-			),
-			'duplicate_page'     => array(
-				'image_url'   => wpda_form_PLUGIN_URI . 'images/featured_plugins/featured-duplicate.png',
-				'site_url'    => 'https://wpdevart.com/wordpress-duplicate-page-plugin-easily-clone-posts-and-pages/',
-				'title'       => 'WordPress Duplicate page',
-				'description' => 'Duplicate Page or Post is a great tool that allows duplicating pages and posts. Now you can do it with one click.',
 			),
 		);
 		?>
