@@ -1092,6 +1092,18 @@ border-bottom:none;
 	#wpdevart .form-lists .order + .col-md-2 + .col-md-2{
 		width:14%;
 	}
+	/* Forms list: centre the number, name, submissions, shortcode and buttons of a row on one line. */
+	#wpdevart .form-lists .addFormBox,
+	#wpdevart .form-lists .addFormBox .order + div + div + div + div{
+		display:flex;
+		align-items:center;
+	}
+	#wpdevart .form-lists .addFormBox h4,
+	#wpdevart .form-lists .addFormBox .order span{
+		margin-top:0px;
+		margin-bottom:0px;
+		vertical-align:top;
+	}
 	#wpdevart  #addNewForm .hidden-xs:nth-child(4){
 		padding:0px 0px 0px 15px;
 	}

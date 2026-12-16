@@ -3,9 +3,9 @@ Contributors: wpdevart
 Donate link: https://wpdevart.com/wordpress-contact-form-plugin
 Tags:  contact form, wordpress contact form, responsive contact form, form builder, contact form plugin
 Requires at least: 5.0
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.0
-Stable tag: 2.2.1
+Stable tag: 2.2.2
 License: GPLv3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -298,6 +298,10 @@ Below you can check all design settings we have
 Configure design settings and then save it.
 
 == Changelog ==
+
+= 2.2.2 =
+
+* Fixed: in the Forms list, the number, name, submissions count, shortcode and buttons of each form are now aligned on one line.
 
 = 2.2.1 =
 
