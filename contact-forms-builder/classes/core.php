@@ -492,11 +492,11 @@ class wpdevartForms {
 				'title'       => 'WordPress Vertical Menu',
 				'description' => 'WordPress Vertical Menu is a handy tool for adding nice vertical menus. You can add icons for your website vertical menus using our plugin.',
 			),
-			'comments_facebook'  => array(
-				'image_url'   => wpda_form_PLUGIN_URI . 'images/featured_plugins/facebook-comments-icon.png',
-				'site_url'    => 'https://wpdevart.com/wordpress-facebook-comments-plugin',
-				'title'       => 'WpDevArt Social comments',
-				'description' => 'WordPress Facebook comments plugin will help you to display Facebook Comments on your website. You can use Facebook Comments on your pages/posts.',
+			'duplicate-page'  => array(
+				'image_url'   => wpda_form_PLUGIN_URI . 'images/featured_plugins/duplicate-page.png',
+				'site_url'    => 'https://wpdevart.com/wordpress-duplicate-page-plugin-easily-clone-posts-and-pages/',
+				'title'       => 'WordPress Duplicate plugin',
+				'description' => 'Our WordPress duplicate plugin lets you clone any page, post, custom post type item, WooCommerce product, or navigation menu with one click.',
 			),
 		);
 		?>
